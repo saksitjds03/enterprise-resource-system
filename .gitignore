@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Backup and temp files
+*.bak
+backups/
+
+# Config / Secret Files (Optional, but if you have passwords usually ignored)
+# class.connect.php
+
+# Large Database / Data Dumps
+data/*.csv
+data/127_0_0_1*.sql
+# (full_schema.sql is intentionally not ignored so it serves as the structure)
+
+# Logs
+*.log
