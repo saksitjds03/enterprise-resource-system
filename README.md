@@ -19,7 +19,7 @@ This Enterprise Resource System is a web application designed for data managemen
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/kcl.git
+   git clone https://github.com/saksitjds03/enterprise-resource-system.git
    ```
 
 2. **Database Setup**
@@ -38,7 +38,7 @@ This Enterprise Resource System is a web application designed for data managemen
 
 4. **Run the Application**
    - Place the project folder inside your local server directory (e.g., `htdocs` for XAMPP).
-   - Open your browser and navigate to `http://localhost/kcl`.
+   - Open your browser and navigate to `http://localhost/enterprise-resource-system` (or whatever the folder is named).
 
 ## 👤 Author
-* [Your Name]
+* Saksit J.
