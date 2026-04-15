@@ -1,9 +1,9 @@
-# Business Management System
+# Enterprise Resource System
 
 > **Note**: This project is built using PHP and MySQL.
 
 ## 📝 Description
-This Business Management System is a web application designed for data management. It provides user authentication, data tracking, and reporting features.
+This Enterprise Resource System is a web application designed for data management. It provides user authentication, data tracking, and reporting features.
 
 ## 🚀 Features
 - **User Authentication**: Secure login and session management.
